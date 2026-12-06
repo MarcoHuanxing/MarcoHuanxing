@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 296" width="960" height="296" role="img" aria-label="Vibe Coding Focus and Workflow">
+  <defs>
+    <linearGradient id="vBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131923"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#58a6ff"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/><stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fb950"/><stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="g5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b949e"/><stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="158" y="129" width="188" height="8" rx="4"/></clipPath>
+    <clipPath id="c2"><rect x="158" y="159" width="186" height="8" rx="4"/></clipPath>
+    <clipPath id="c3"><rect x="158" y="189" width="176" height="8" rx="4"/></clipPath>
+    <clipPath id="c4"><rect x="158" y="219" width="172" height="8" rx="4"/></clipPath>
+    <clipPath id="c5"><rect x="158" y="249" width="39" height="8" rx="4"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="294" rx="14" fill="url(#vBg)" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Clean Window Header -->
+  <circle cx="26" cy="24" r="4.5" fill="#30363d"/>
+  <circle cx="42" cy="24" r="4.5" fill="#30363d"/>
+  <circle cx="58" cy="24" r="4.5" fill="#30363d"/>
+  <text x="78" y="28" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="0.7" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace">
+    STARDUST // VIBE CODING WORKFLOW
+  </text>
+  <rect x="794" y="13" width="144" height="22" rx="11" fill="#1e2438" stroke="#3730a3" stroke-width="1"/>
+  <circle cx="809" cy="24" r="3" fill="#3fb950">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="820" y="27.6" fill="#818cf8" font-size="10" font-weight="600" letter-spacing="0.5" font-family="'SF Mono', Consolas, monospace">AI SYNC · ACTIVE</text>
+
+  <line x1="18" y1="44" x2="942" y2="44" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Left Panel: Focus Dimensions -->
+  <rect x="20" y="56" width="426" height="220" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="38" y="81" fill="#818cf8" font-size="10.5" font-weight="700" letter-spacing="0.8" font-family="'SF Mono', Consolas, monospace">PROFILE // 关注维度</text>
+  <rect x="364" y="67" width="64" height="19" rx="9.5" fill="#1e2438" stroke="#3730a3" stroke-width="1"/>
+  <text x="396" y="79.8" text-anchor="middle" fill="#818cf8" font-size="9" font-weight="700" font-family="'SF Mono', Consolas, monospace">EXPLORER</text>
+
+  <text x="38" y="104" font-size="12.5" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">
+    <tspan fill="#8b949e">开发方式：</tspan>
+    <tspan fill="#e6edf3" font-weight="600">AI 协作开发 · Vibe Coding</tspan>
+  </text>
+  <line x1="38" y1="115" x2="428" y2="115" stroke="#21262d" stroke-width="1"/>
+
+  <!-- 5 Clean Animated Stat Rows -->
+  <text x="38" y="137" fill="#c9d1d9" font-size="11.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">好奇探索</text>
+  <text x="104" y="136.5" fill="#6e7681" font-size="9.5" font-family="'SF Mono', Consolas, monospace">IDEA</text>
+  <rect x="158" y="129" width="196" height="8" rx="4" fill="#21262d"/>
+  <rect x="158" y="129" width="188" height="8" rx="4" fill="url(#g1)"/>
+  <g clip-path="url(#c1)"><rect x="90" y="129" width="54" height="8" fill="url(#sheen)"><animate attributeName="x" values="98;365;365" keyTimes="0;0.55;1" dur="3.8s" repeatCount="indefinite"/></rect></g>
+  <text x="428" y="137" text-anchor="end" fill="#8b949e" font-size="10.5" font-weight="600" font-family="'SF Mono', Consolas, monospace">96 / 100</text>
+
+  <text x="38" y="167" fill="#c9d1d9" font-size="11.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">AI 协作</text>
+  <text x="104" y="166.5" fill="#6e7681" font-size="9.5" font-family="'SF Mono', Consolas, monospace">SYNC</text>
+  <rect x="158" y="159" width="196" height="8" rx="4" fill="#21262d"/>
+  <rect x="158" y="159" width="186" height="8" rx="4" fill="url(#g2)"/>
+  <g clip-path="url(#c2)"><rect x="90" y="159" width="54" height="8" fill="url(#sheen)"><animate attributeName="x" values="98;365;365" keyTimes="0;0.55;1" dur="3.8s" begin="0.4s" repeatCount="indefinite"/></rect></g>
+  <text x="428" y="167" text-anchor="end" fill="#8b949e" font-size="10.5" font-weight="600" font-family="'SF Mono', Consolas, monospace">95 / 100</text>
+
+  <text x="38" y="197" fill="#c9d1d9" font-size="11.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">交互体验</text>
+  <text x="104" y="196.5" fill="#6e7681" font-size="9.5" font-family="'SF Mono', Consolas, monospace">UI/UX</text>
+  <rect x="158" y="189" width="196" height="8" rx="4" fill="#21262d"/>
+  <rect x="158" y="189" width="176" height="8" rx="4" fill="url(#g3)"/>
+  <g clip-path="url(#c3)"><rect x="90" y="189" width="54" height="8" fill="url(#sheen)"><animate attributeName="x" values="98;365;365" keyTimes="0;0.55;1" dur="3.8s" begin="0.8s" repeatCount="indefinite"/></rect></g>
+  <text x="428" y="197" text-anchor="end" fill="#8b949e" font-size="10.5" font-weight="600" font-family="'SF Mono', Consolas, monospace">90 / 100</text>
+
+  <text x="38" y="227" fill="#c9d1d9" font-size="11.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">测试打磨</text>
+  <text x="104" y="226.5" fill="#6e7681" font-size="9.5" font-family="'SF Mono', Consolas, monospace">TEST</text>
+  <rect x="158" y="219" width="196" height="8" rx="4" fill="#21262d"/>
+  <rect x="158" y="219" width="172" height="8" rx="4" fill="url(#g4)"/>
+  <g clip-path="url(#c4)"><rect x="90" y="219" width="54" height="8" fill="url(#sheen)"><animate attributeName="x" values="98;365;365" keyTimes="0;0.55;1" dur="3.8s" begin="1.2s" repeatCount="indefinite"/></rect></g>
+  <text x="428" y="227" text-anchor="end" fill="#8b949e" font-size="10.5" font-weight="600" font-family="'SF Mono', Consolas, monospace">88 / 100</text>
+
+  <text x="38" y="257" fill="#c9d1d9" font-size="11.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">手写代码</text>
+  <text x="104" y="256.5" fill="#6e7681" font-size="9.5" font-family="'SF Mono', Consolas, monospace">HAND</text>
+  <rect x="158" y="249" width="196" height="8" rx="4" fill="#21262d"/>
+  <rect x="158" y="249" width="39" height="8" rx="4" fill="url(#g5)"/>
+  <g clip-path="url(#c5)"><rect x="115" y="249" width="28" height="8" fill="url(#sheen)"><animate attributeName="x" values="115;215;215" keyTimes="0;0.5;1" dur="3.8s" begin="1.6s" repeatCount="indefinite"/></rect></g>
+  <text x="428" y="257" text-anchor="end" fill="#8b949e" font-size="10.5" font-weight="600" font-family="'SF Mono', Consolas, monospace">20 / 100</text>
+
+  <!-- Right Panel: Workflow + Terminal -->
+  <rect x="462" y="56" width="478" height="220" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="480" y="81" fill="#58a6ff" font-size="10.5" font-weight="700" letter-spacing="0.8" font-family="'SF Mono', Consolas, monospace">WORKFLOW // 开发日常</text>
+  <text x="922" y="81" text-anchor="end" fill="#6e7681" font-size="9.5" letter-spacing="0.6" font-family="'SF Mono', Consolas, monospace">WISH + TEST</text>
+
+  <!-- Connector & single subtle moving dot -->
+  <line x1="526" y1="136" x2="876" y2="136" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="526" cy="136" r="3.4" fill="#818cf8" opacity="0">
+    <animate attributeName="cx" values="526;876" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.08;0.92;1" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- 4 Clean Step Nodes -->
+  <g>
+    <rect x="480" y="98" width="92" height="74" rx="9" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <text x="490" y="113" fill="#818cf8" font-size="9" font-weight="700" font-family="'SF Mono', monospace">01</text>
+    <path d="M526 118 C527 123 529 125 534 126 C529 127 527 129 526 134 C525 129 523 127 518 126 C523 125 525 123 526 118 Z" fill="#818cf8"/>
+    <text x="526" y="151" text-anchor="middle" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">想法</text>
+    <text x="526" y="164" text-anchor="middle" fill="#6e7681" font-size="8.5" font-family="'SF Mono', monospace">IDEA</text>
+  </g>
+  <g>
+    <rect x="596" y="98" width="92" height="74" rx="9" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <text x="606" y="113" fill="#58a6ff" font-size="9" font-weight="700" font-family="'SF Mono', monospace">02</text>
+    <g transform="translate(642, 126)" stroke="#58a6ff" stroke-width="1.6" stroke-linecap="round" fill="none">
+      <line x1="-6" y1="6" x2="5" y2="-5"/>
+      <circle cx="5" cy="-5" r="2" fill="#58a6ff" stroke="none"/>
+    </g>
+    <text x="642" y="151" text-anchor="middle" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">许愿</text>
+    <text x="642" y="164" text-anchor="middle" fill="#6e7681" font-size="8.5" font-family="'SF Mono', monospace">PROMPT</text>
+  </g>
+  <g>
+    <rect x="712" y="98" width="92" height="74" rx="9" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <text x="722" y="113" fill="#38bdf8" font-size="9" font-weight="700" font-family="'SF Mono', monospace">03</text>
+    <g transform="translate(758, 126)">
+      <g>
+        <polygon points="0,-8 7,-4 7,4 0,8 -7,4 -7,-4" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+      </g>
+      <circle r="2.6" fill="#38bdf8"/>
+    </g>
+    <text x="758" y="151" text-anchor="middle" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">实现</text>
+    <text x="758" y="164" text-anchor="middle" fill="#6e7681" font-size="8.5" font-family="'SF Mono', monospace">BUILD</text>
+  </g>
+  <g>
+    <rect x="828" y="98" width="92" height="74" rx="9" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <text x="838" y="113" fill="#3fb950" font-size="9" font-weight="700" font-family="'SF Mono', monospace">04</text>
+    <g transform="translate(874, 126)">
+      <circle r="8" fill="none" stroke="#3fb950" stroke-width="1.4"/>
+      <polyline points="-3.6,0.3 -1,2.9 3.9,-2.7" fill="none" stroke="#3fb950" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="874" y="151" text-anchor="middle" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">测试</text>
+    <text x="874" y="164" text-anchor="middle" fill="#6e7681" font-size="8.5" font-family="'SF Mono', monospace">VERIFY</text>
+  </g>
+
+  <!-- Mini Clean Terminal -->
+  <rect x="480" y="188" width="440" height="73" rx="8" fill="#090d13" stroke="#30363d" stroke-width="1"/>
+  <text x="496" y="209" font-size="11" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace">
+    <tspan fill="#818cf8" font-weight="700">$</tspan>
+    <tspan fill="#e6edf3"> vibe run</tspan>
+    <tspan fill="#8b949e"> --focus=</tspan><tspan fill="#58a6ff">ux</tspan>
+    <tspan fill="#8b949e"> --verify=</tspan><tspan fill="#3fb950">true</tspan>
+  </text>
+  <text x="496" y="230" font-size="11" font-family="'PingFang SC', 'Microsoft YaHei', 'SF Mono', sans-serif">
+    <tspan fill="#58a6ff" font-weight="700">▸ </tspan>
+    <tspan fill="#c9d1d9">"先把问题和想法理清，剩下的和 AI 一起迭代实现。"</tspan>
+  </text>
+  <text x="496" y="251" font-size="11" font-family="'SF Mono', 'PingFang SC', 'Microsoft YaHei', monospace">
+    <tspan fill="#3fb950" font-weight="700">✓ </tspan>
+    <tspan fill="#8b949e">Tests passed · 能跑就行，顺便再打磨下细节 </tspan>
+    <tspan fill="#818cf8">▌<animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" calcMode="discrete" dur="1.05s" repeatCount="indefinite"/></tspan>
+  </text>
+</svg>

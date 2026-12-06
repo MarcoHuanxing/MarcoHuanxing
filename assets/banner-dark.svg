@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 226" width="960" height="226" role="img" aria-label="MarcoHuanxing — Huanxing / Stardust">
+  <defs>
+    <clipPath id="bClip"><rect x="1" y="1" width="958" height="224" rx="14"/></clipPath>
+    <linearGradient id="bBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131923"/>
+    </linearGradient>
+    <radialGradient id="bGlow" cx="84%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#6e7681" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#bClip)">
+    <rect x="1" y="1" width="958" height="224" rx="14" fill="url(#bBg)"/>
+    <rect x="1" y="1" width="958" height="224" rx="14" fill="url(#dotGrid)"/>
+    <rect x="1" y="1" width="958" height="224" rx="14" fill="url(#bGlow)"/>
+
+    <!-- Top subtle light sweep -->
+    <rect x="-200" y="1" width="200" height="2" fill="url(#bSweep)">
+      <animate attributeName="x" values="-200;1060" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <circle cx="560" cy="36" r="1.4" fill="#818cf8"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="3.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="640" cy="28" r="1.1" fill="#38bdf8"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="4.2s" begin="1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="705" cy="58" r="1.5" fill="#58a6ff"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="3.1s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="24" r="1.2" fill="#818cf8"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="3.9s" begin="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="912" cy="42" r="1.4" fill="#38bdf8"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="3.5s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="930" cy="170" r="1.3" fill="#818cf8"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="4.0s" begin="1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="680" cy="186" r="1.1" fill="#38bdf8"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="3.7s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="615" cy="134" r="1.2" fill="#58a6ff"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="4.4s" begin="2.0s" repeatCount="indefinite"/></circle>
+
+    <!-- Subtle constellation connecting line -->
+    <polyline points="560,36 640,28 705,58 760,24" fill="none" stroke="#818cf8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Right centerpiece: sleek modern orbital stardust ring -->
+    <g transform="translate(815, 113)">
+      <circle r="76" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="4 6"/>
+      <g>
+        <circle cx="76" cy="0" r="3.5" fill="#818cf8"/>
+        <circle cx="-76" cy="0" r="2.2" fill="#38bdf8" opacity="0.7"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="34s" repeatCount="indefinite"/>
+      </g>
+      <circle r="50" fill="none" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1"/>
+      <g>
+        <circle cx="0" cy="-50" r="2.8" fill="#38bdf8"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
+      </g>
+      <circle r="26" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="2 4"/>
+      <path d="M0 -13 C1.5 -4 4 -1.5 13 0 C4 1.5 1.5 4 0 13 C-1.5 4 -4 1.5 -13 0 C-4 -1.5 -1.5 -4 0 -13 Z" fill="url(#bAccent)">
+        <animate attributeName="opacity" values="0.72;1;0.72" dur="3.4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Left Content Block -->
+    <g>
+      <!-- Status pill -->
+      <rect x="46" y="28" width="166" height="23" rx="11.5" fill="#1e2438" stroke="#3730a3" stroke-width="1"/>
+      <circle cx="61" cy="39.5" r="3.2" fill="#3fb950">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="72" y="43.2" fill="#818cf8" font-size="10.5" font-weight="600" letter-spacing="0.4" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace">Vibe Coding · Online</text>
+
+      <!-- Main Name -->
+      <text x="46" y="96" fill="#e6edf3" font-size="42" font-weight="800" letter-spacing="-0.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+        MarcoHuanxing
+      </text>
+
+      <!-- Subtitle -->
+      <text x="48" y="124" font-size="14.5" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif">
+        <tspan fill="#e6edf3" font-weight="600">寰星</tspan>
+        <tspan fill="#8b949e"> · Huanxing / Stardust</tspan>
+        <tspan fill="#6e7681">   ·   </tspan>
+        <tspan fill="#8b949e">愿每个人都被世界温柔以待</tspan>
+      </text>
+
+      <!-- Clean Quote Line -->
+      <rect x="46" y="140" width="3" height="20" rx="1.5" fill="url(#bAccent)"/>
+      <text x="58" y="154.5" fill="#c9d1d9" font-size="12.5" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">
+        探索原理、打造趁手的小工具，在软件开发与数字创作之间持续实践。
+      </text>
+
+      <!-- Clean Interest Tags -->
+      <g font-size="10.8" font-weight="500" font-family="'PingFang SC', 'Microsoft YaHei', 'SF Mono', sans-serif">
+        <rect x="46" y="177" width="84" height="23" rx="6" fill="#161b22" stroke="#30363d"/>
+        <text x="88" y="192" text-anchor="middle" fill="#c9d1d9">#VibeCoder</text>
+
+        <rect x="138" y="177" width="76" height="23" rx="6" fill="#161b22" stroke="#30363d"/>
+        <text x="176" y="192" text-anchor="middle" fill="#c9d1d9">#能跑就行</text>
+
+        <rect x="222" y="177" width="66" height="23" rx="6" fill="#161b22" stroke="#30363d"/>
+        <text x="255" y="192" text-anchor="middle" fill="#c9d1d9">#Unity</text>
+
+        <rect x="296" y="177" width="76" height="23" rx="6" fill="#161b22" stroke="#30363d"/>
+        <text x="334" y="192" text-anchor="middle" fill="#c9d1d9">#VRChat</text>
+
+        <rect x="380" y="177" width="78" height="23" rx="6" fill="#161b22" stroke="#30363d"/>
+        <text x="419" y="192" text-anchor="middle" fill="#c9d1d9">#AstrBot</text>
+
+        <rect x="466" y="177" width="80" height="23" rx="6" fill="#161b22" stroke="#30363d"/>
+        <text x="506" y="192" text-anchor="middle" fill="#c9d1d9">#OpenWrt</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="958" height="224" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
