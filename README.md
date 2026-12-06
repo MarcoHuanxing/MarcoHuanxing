@@ -114,11 +114,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cs,dotnet,js,ts,kotlin,powershell,bash,nodejs,html,css,unity,androidstudio,linux,git,vscode&theme=dark&perline=8" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cs,dotnet,js,ts,kotlin,powershell,bash,nodejs,html,css,unity,androidstudio,linux,git,vscode&theme=light&perline=8" />
-      <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,ts,kotlin,powershell,bash,nodejs,html,css,unity,androidstudio,linux,git,vscode&theme=light&perline=8" alt="Tech Stack Icons" />
-    </picture>
+    <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,ts,kotlin,powershell,bash,nodejs,html,css,unity,androidstudio,linux,git,vscode&perline=8" alt="Tech Stack Icons" />
   </a>
   <br />
   <sub>（注：以上仓库大多与 AI 进行一个“许愿+测试”编写，欢迎 PR 指教）</sub>
