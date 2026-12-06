@@ -28,9 +28,9 @@
 
 <br />
 
-<!-- 🐱 二次元动态访客计数器 Moe Counter（支持切换主题：capoo-1 / capoo-2 / asoul / moebooru / miku / gelbooru） -->
+<!-- 🐱 二次元访客计数器 Moe Counter（清晰数字主题：moebooru / gelbooru / nixietube-1 / asoul，更多预览见 count.getloli.com） -->
 <div align="center">
-  <img src="https://count.getloli.com/@MarcoHuanxing?theme=capoo-1&length=7" alt="Moe Counter" />
+  <img src="https://count.getloli.com/@MarcoHuanxing?theme=moebooru&length=6&scale=0.85" alt="Moe Counter" />
   <br />
   <sub>感谢停留，你是第这么多位来到这里的访客。</sub>
 </div>
