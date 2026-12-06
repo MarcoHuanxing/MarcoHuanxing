@@ -117,7 +117,7 @@
     <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,ts,kotlin,powershell,bash,nodejs,html,css,unity,androidstudio,linux,git,vscode&perline=8" alt="Tech Stack Icons" />
   </a>
   <br />
-  <sub>（注：以上仓库大多与 AI 进行一个“许愿+测试”编写，欢迎 PR 指教）</sub>
+  <sub>（注：以上语言大多与 AI 进行一个“许愿+测试”编写，欢迎 PR 指教）</sub>
 </div>
 
 <br />
