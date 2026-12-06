@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 112" width="960" height="112" role="img" aria-label="Vibe Coding Workflow: Idea, Prompt, Build, Verify">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Container -->
+  <rect x="1" y="1" width="958" height="110" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Top micro header -->
+  <text x="28" y="25" fill="#8c959f" font-size="10.5" font-weight="600" letter-spacing="0.8" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace">
+    VIBE CODING · WORKFLOW
+  </text>
+  <text x="932" y="25" text-anchor="end" fill="#656d76" font-size="11" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">
+    把时间留给更加值得的事.
+  </text>
+
+  <!-- Connector hairline & single subtle traveling pulse -->
+  <line x1="128" y1="68" x2="832" y2="68" stroke="#d0d7de" stroke-width="1.2"/>
+  <circle cx="128" cy="68" r="3.2" fill="#4f46e5" opacity="0">
+    <animate attributeName="cx" values="128;832" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.08;0.92;1" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Step 1: 01 想法 Idea (x=28..228, w=200) -->
+  <g>
+    <rect x="28" y="42" width="200" height="52" rx="9" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="44" y="63" fill="#4f46e5" font-size="10.5" font-weight="700" font-family="'SF Mono', Consolas, monospace">01</text>
+    <text x="66" y="63" fill="#1f2328" font-size="13" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">想法 · Idea</text>
+    <text x="44" y="82" fill="#656d76" font-size="11" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">发现日常问题与好奇点</text>
+  </g>
+
+  <!-- Step 2: 02 许愿 Prompt (x=262..462, w=200) -->
+  <g>
+    <rect x="262" y="42" width="200" height="52" rx="9" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="278" y="63" fill="#4f46e5" font-size="10.5" font-weight="700" font-family="'SF Mono', Consolas, monospace">02</text>
+    <text x="300" y="63" fill="#1f2328" font-size="13" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">许愿 · Prompt</text>
+    <text x="278" y="82" fill="#656d76" font-size="11" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">梳理需求与预期体验</text>
+  </g>
+
+  <!-- Step 3: 03 实现 Build (x=496..696, w=200) -->
+  <g>
+    <rect x="496" y="42" width="200" height="52" rx="9" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="512" y="63" fill="#0ea5e9" font-size="10.5" font-weight="700" font-family="'SF Mono', Consolas, monospace">03</text>
+    <text x="534" y="63" fill="#1f2328" font-size="13" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">实现 · Build</text>
+    <text x="512" y="82" fill="#656d76" font-size="11" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">与 AI 协作快速原型迭代</text>
+  </g>
+
+  <!-- Step 4: 04 测试 Verify (x=730..930, w=200) -->
+  <g>
+    <rect x="730" y="42" width="200" height="52" rx="9" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="746" y="63" fill="#0ea5e9" font-size="10.5" font-weight="700" font-family="'SF Mono', Consolas, monospace">04</text>
+    <text x="768" y="63" fill="#1f2328" font-size="13" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">测试 · Verify</text>
+    <text x="746" y="82" fill="#656d76" font-size="11" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">验证可靠性并打磨细节</text>
+  </g>
+</svg>
