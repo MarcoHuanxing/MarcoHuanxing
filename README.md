@@ -32,7 +32,15 @@
   <a href="https://github.com/MarcoHuanxing?tab=followers">
     <img src="https://img.shields.io/github/followers/MarcoHuanxing?label=Followers&style=for-the-badge&color=6366f1&labelColor=24292f&logo=github" alt="Followers" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=MarcoHuanxing&label=Views&color=4f46e5&style=for-the-badge" alt="Profile Views" />
+</div>
+
+<br />
+
+<!-- 访客计数器 Moe Counter（清晰数字主题：moebooru / gelbooru / nixietube-1 / asoul，更多预览见 count.getloli.com） -->
+<div align="center">
+  <img src="https://count.getloli.com/@MarcoHuanxing?theme=moebooru&length=6&scale=0.85" alt="Moe Counter" />
+  <br />
+  <sub>感谢停留，你是第这么多位来到这里的访客。</sub>
 </div>
 
 <br />
