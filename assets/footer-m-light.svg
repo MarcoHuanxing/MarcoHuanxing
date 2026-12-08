@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 116" width="400" height="116" role="img" aria-label="Footer">
+  <defs>
+    <clipPath id="fmClip"><rect x="1" y="1" width="398" height="114" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#fmClip)">
+    <rect x="1" y="1" width="398" height="114" rx="12" fill="#ffffff"/>
+    <g opacity="0.14">
+      <path d="M0 44 Q 100 22, 200 44 T 400 44 T 600 44 T 800 44 L 800 116 L 0 116 Z" fill="#6366f1"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-400 0" dur="14s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.18">
+      <path d="M-400 58 Q -300 40, -200 58 T 0 58 T 200 58 T 400 58 L 400 116 L -400 116 Z" fill="#38bdf8"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="400 0" dur="10s" repeatCount="indefinite"/>
+    </g>
+    <text x="200" y="44" text-anchor="middle" fill="#1f2328" font-size="15" font-weight="600" letter-spacing="0.4" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">
+      保持好奇，继续探索
+    </text>
+    <text x="200" y="67" text-anchor="middle" fill="#656d76" font-size="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+      Stay curious. Keep exploring.
+    </text>
+    <text x="200" y="90" text-anchor="middle" fill="#656d76" font-size="12" font-family="'SF Mono', 'PingFang SC', monospace">
+      持续更新的探索记录 · huanxing.icu
+    </text>
+  </g>
+  <rect x="1" y="1" width="398" height="114" rx="12" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>

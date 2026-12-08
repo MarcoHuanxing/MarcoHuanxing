@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="MarcoHuanxing — Huanxing / Stardust">
+  <defs>
+    <clipPath id="bmClip"><rect x="1" y="1" width="398" height="298" rx="12"/></clipPath>
+    <linearGradient id="bmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <radialGradient id="bmGlow" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bmAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="bmSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="bmDotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="0.9" fill="#8c959f" opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#bmClip)">
+    <rect x="1" y="1" width="398" height="298" rx="12" fill="url(#bmBg)"/>
+    <rect x="1" y="1" width="398" height="298" rx="12" fill="url(#bmDotGrid)"/>
+    <rect x="1" y="1" width="398" height="298" rx="12" fill="url(#bmGlow)"/>
+
+    <rect x="-120" y="1" width="120" height="2" fill="url(#bmSweep)">
+      <animate attributeName="x" values="-120;460" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <circle cx="274" cy="24" r="1.3" fill="#4f46e5"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="3.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="306" cy="18" r="1.1" fill="#0ea5e9"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="4.1s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="378" cy="28" r="1.3" fill="#2563eb"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="3.2s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="382" cy="108" r="1.1" fill="#4f46e5"><animate attributeName="opacity" values="0.18;0.75;0.18" dur="3.8s" begin="1.5s" repeatCount="indefinite"/></circle>
+
+    <!-- Top-right compact orbital stardust mark -->
+    <g transform="translate(340, 62)">
+      <circle r="34" fill="none" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 4"/>
+      <g>
+        <circle cx="34" cy="0" r="2.6" fill="#4f46e5"/>
+        <circle cx="-34" cy="0" r="1.8" fill="#0ea5e9" opacity="0.75"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+      </g>
+      <circle r="22" fill="none" stroke="#4f46e5" stroke-opacity="0.32" stroke-width="1"/>
+      <g>
+        <circle cx="0" cy="-22" r="2.1" fill="#0ea5e9"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+      </g>
+      <path d="M0 -8 C1 -2.5 2.5 -1 8 0 C2.5 1 1 2.5 0 8 C-1 2.5 -2.5 1 -8 0 C-2.5 -1 -1 -2.5 0 -8 Z" fill="url(#bmAccent)">
+        <animate attributeName="opacity" values="0.72;1;0.72" dur="3.4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Status Pill -->
+    <rect x="16" y="22" width="180" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+    <circle cx="31" cy="34" r="3.2" fill="#0d9488">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="42" y="38.2" fill="#4f46e5" font-size="12" font-weight="600" letter-spacing="0.2" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace">Vibe Coding · Online</text>
+
+    <!-- Main Name -->
+    <text x="16" y="96" fill="#1f2328" font-size="30" font-weight="800" letter-spacing="-0.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+      MarcoHuanxing
+    </text>
+
+    <!-- Subtitle -->
+    <text x="16" y="126" font-size="15" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif">
+      <tspan fill="#1f2328" font-weight="600">寰星</tspan>
+      <tspan fill="#656d76"> · Huanxing / Stardust</tspan>
+    </text>
+    <text x="16" y="148" fill="#656d76" font-size="13" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">
+      愿每个人都被世界温柔以待
+    </text>
+
+    <!-- Two-line quote -->
+    <rect x="16" y="166" width="3" height="38" rx="1.5" fill="url(#bmAccent)"/>
+    <text x="27" y="180" fill="#334155" font-size="13" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">探索原理、打造趁手的小工具，</text>
+    <text x="27" y="200" fill="#334155" font-size="13" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">在软件开发与数字创作之间持续实践。</text>
+
+    <!-- 2x3 Tags -->
+    <g font-size="12" font-weight="500" font-family="'PingFang SC', 'Microsoft YaHei', 'SF Mono', sans-serif">
+        <rect x="16" y="226" width="90" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+        <text x="61.0" y="242" text-anchor="middle" fill="#334155">#VibeCoder</text>
+        <rect x="114" y="226" width="75" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+        <text x="151.5" y="242" text-anchor="middle" fill="#334155">#能跑就行</text>
+        <rect x="197" y="226" width="62" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+        <text x="228.0" y="242" text-anchor="middle" fill="#334155">#Unity</text>
+        <rect x="16" y="258" width="69" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+        <text x="50.5" y="274" text-anchor="middle" fill="#334155">#VRChat</text>
+        <rect x="93" y="258" width="76" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+        <text x="131.0" y="274" text-anchor="middle" fill="#334155">#AstrBot</text>
+        <rect x="177" y="258" width="76" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+        <text x="215.0" y="274" text-anchor="middle" fill="#334155">#OpenWrt</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="398" height="298" rx="12" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>
