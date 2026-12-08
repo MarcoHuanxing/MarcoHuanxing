@@ -19,7 +19,7 @@
   </g>
   <g opacity="0">
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.37;0.62;0.66;1" dur="15s" repeatCount="indefinite"/>
-    <text x="34" y="54" fill="#1f2328" font-size="14" font-weight="500" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">「 把重复的部分交给工具与 AI，把时间留给原理、体验和更加值得的事。 」</text>
+    <text x="34" y="54" fill="#1f2328" font-size="14" font-weight="500" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">「 把重复的部分交给工具与 AI，自己专注在原理理解与交互打磨上。 」</text>
     <text x="936" y="68" text-anchor="end" fill="#656d76" font-size="10.8" font-family="'SF Mono', 'PingFang SC', sans-serif">—— About Vibe Coding</text>
   </g>
   <g opacity="0">

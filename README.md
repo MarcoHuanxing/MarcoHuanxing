@@ -13,11 +13,11 @@
 <div align="center">
   <a href="https://huanxing.icu" target="_blank">
     <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=14&duration=3200&pause=1100&color=818CF8&center=true&vCenter=true&width=360&height=36&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%97%B6%E9%97%B4%E7%95%99%E7%BB%99%E6%9B%B4%E5%80%BC%E5%BE%97%E7%9A%84%E4%BA%8B;Stay+curious.+Keep+exploring." />
-      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=14&duration=3200&pause=1100&color=4F46E5&center=true&vCenter=true&width=360&height=36&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%97%B6%E9%97%B4%E7%95%99%E7%BB%99%E6%9B%B4%E5%80%BC%E5%BE%97%E7%9A%84%E4%BA%8B;Stay+curious.+Keep+exploring." />
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=18&duration=3200&pause=1100&color=818CF8&center=true&vCenter=true&width=720&height=42&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%97%B6%E9%97%B4%E7%95%99%E7%BB%99%E6%9B%B4%E5%80%BC%E5%BE%97%E7%9A%84%E4%BA%8B;Stay+curious.+Keep+exploring." />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=18&duration=3200&pause=1100&color=4F46E5&center=true&vCenter=true&width=720&height=42&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%97%B6%E9%97%B4%E7%95%99%E7%BB%99%E6%9B%B4%E5%80%BC%E5%BE%97%E7%9A%84%E4%BA%8B;Stay+curious.+Keep+exploring." />
-      <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=18&duration=3200&pause=1100&color=4F46E5&center=true&vCenter=true&width=720&height=42&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%97%B6%E9%97%B4%E7%95%99%E7%BB%99%E6%9B%B4%E5%80%BC%E5%BE%97%E7%9A%84%E4%BA%8B;Stay+curious.+Keep+exploring." alt="Typing SVG" />
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=14&duration=3200&pause=1100&color=818CF8&center=true&vCenter=true&width=360&height=36&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%83%B3%E6%B3%95%E5%8F%98%E6%88%90%E7%8E%B0%E5%AE%9E;Stay+curious.+Keep+exploring." />
+      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=14&duration=3200&pause=1100&color=4F46E5&center=true&vCenter=true&width=360&height=36&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%83%B3%E6%B3%95%E5%8F%98%E6%88%90%E7%8E%B0%E5%AE%9E;Stay+curious.+Keep+exploring." />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=18&duration=3200&pause=1100&color=818CF8&center=true&vCenter=true&width=720&height=42&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%83%B3%E6%B3%95%E5%8F%98%E6%88%90%E7%8E%B0%E5%AE%9E;Stay+curious.+Keep+exploring." />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=18&duration=3200&pause=1100&color=4F46E5&center=true&vCenter=true&width=720&height=42&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%83%B3%E6%B3%95%E5%8F%98%E6%88%90%E7%8E%B0%E5%AE%9E;Stay+curious.+Keep+exploring." />
+      <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=18&duration=3200&pause=1100&color=4F46E5&center=true&vCenter=true&width=720&height=42&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B0%E6%98%9F+%28Huanxing+%2F+Stardust%29;%E6%8A%8A%E6%97%A5%E5%B8%B8%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E5%8A%A8%E6%89%8B%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%B0%8F%E9%A1%B9%E7%9B%AE;%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%C2%B7+%E8%87%AA%E5%8A%A8%E5%8C%96+%C2%B7+Unity+%C2%B7+VRChat+%C2%B7+%E6%95%B0%E5%AD%97%E5%88%9B%E4%BD%9C;%E4%B8%8E+AI+%E4%B8%80%E8%B5%B7%E3%80%8C%E8%AE%B8%E6%84%BF+%2B+%E6%B5%8B%E8%AF%95%E3%80%8D%EF%BC%8C%E6%8A%8A%E6%83%B3%E6%B3%95%E5%8F%98%E6%88%90%E7%8E%B0%E5%AE%9E;Stay+curious.+Keep+exploring." alt="Typing SVG" />
     </picture>
   </a>
 </div>
@@ -98,16 +98,6 @@
   </picture>
 </div>
 
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-light.svg" width="100%" alt="divider" />
-  </picture>
-</div>
-
 ## 技术与工具 · Toolbox
 
 <div align="center">
@@ -176,16 +166,6 @@
   <sub><a href="https://github.com/MarcoHuanxing?tab=repositories">查看全部仓库 →</a></sub>
 </p>
 
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-light.svg" width="100%" alt="divider" />
-  </picture>
-</div>
-
 ## 活动记录 · GitHub Analytics
 
 <div align="center">
@@ -208,16 +188,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MarcoHuanxing&background=0d1117&border=30363d&border_radius=10&stroke=21262d&ring=818cf8&fire=38bdf8&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=818cf8&sideLabels=8b949e&dates=6e7681" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=MarcoHuanxing&background=ffffff&border=d0d7de&border_radius=10&stroke=e2e8f0&ring=4f46e5&fire=0ea5e9&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=4f46e5&sideLabels=656d76&dates=8c959f" />
     <img src="https://streak-stats.demolab.com?user=MarcoHuanxing&background=ffffff&border=d0d7de&border_radius=10&stroke=e2e8f0&ring=4f46e5&fire=0ea5e9&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=4f46e5&sideLabels=656d76&dates=8c959f" alt="GitHub Streak" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MarcoHuanxing&bg_color=0d1117&color=c9d1d9&line=818cf8&point=38bdf8&area=true&area_color=4f46e5&border_color=30363d&radius=10&custom_title=MarcoHuanxing%27s%20Contribution%20Graph" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MarcoHuanxing&bg_color=ffffff&color=1f2328&line=4f46e5&point=0ea5e9&area=true&area_color=c7d2fe&border_color=d0d7de&radius=10&custom_title=MarcoHuanxing%27s%20Contribution%20Graph" />
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MarcoHuanxing&bg_color=ffffff&color=1f2328&line=4f46e5&point=0ea5e9&area=true&area_color=c7d2fe&border_color=d0d7de&radius=10&custom_title=MarcoHuanxing%27s%20Contribution%20Graph" alt="Contribution Activity Graph" />
   </picture>
 </div>
 
